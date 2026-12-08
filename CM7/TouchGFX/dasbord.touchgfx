@@ -1,0 +1,823 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "DashboardSmall",
+        "CanvasBufferSize": 12000,
+        "Components": [
+          {
+            "Type": "Box",
+            "Name": "backgroundColor",
+            "Width": 800,
+            "Height": 480,
+            "Color": {
+              "Green": 12,
+              "Blue": 25
+            }
+          },
+          {
+            "Type": "SvgImage",
+            "Name": "leftLines",
+            "X": -276,
+            "Width": 540,
+            "Height": 480,
+            "Image": "__generated\\alternate_theme_images_logos_touchgfx_gradient_embossed_svg.svg",
+            "ImageHorizontalScale": 1.0,
+            "ImageVerticalScale": 1.0
+          },
+          {
+            "Type": "SvgImage",
+            "Name": "rightLines",
+            "X": 536,
+            "Width": 264,
+            "Height": 480,
+            "Image": "background_hexagon.svg",
+            "ImagePositionX": 540.0,
+            "ImageHorizontalScale": -1.0,
+            "ImageVerticalScale": 1.0
+          },
+          {
+            "Type": "Container",
+            "Name": "gauge",
+            "X": -7,
+            "Width": 800,
+            "Height": 480,
+            "Components": []
+          },
+          {
+            "Type": "RadioButton",
+            "Name": "bpmButton",
+            "X": 231,
+            "Y": 170,
+            "Width": 49,
+            "Height": 48,
+            "FileNameSelected": "icon_bpm_active.png",
+            "FileNameSelectedPressed": "icon_bpm_active.png",
+            "FileNameUnselected": "icon_bpm_normal.png",
+            "FileNameUnselectedPressed": "icon_bpm_normal.png",
+            "RadioButtonGroup": "gaugeButtonsGrouproup1"
+          },
+          {
+            "Type": "Container",
+            "Name": "gaugeButtons",
+            "X": 280,
+            "Y": 54,
+            "Width": 256,
+            "Height": 164,
+            "Components": [
+              {
+                "Type": "RadioButton",
+                "Name": "timeButton",
+                "X": 96,
+                "Y": 116,
+                "Width": 49,
+                "Height": 48,
+                "Selected": true,
+                "FileNameSelected": "icon_timer_active.png",
+                "FileNameSelectedPressed": "icon_timer_active.png",
+                "FileNameUnselected": "icon_timer_normal.png",
+                "FileNameUnselectedPressed": "icon_timer_normal.png",
+                "RadioButtonGroup": "gaugeButtonsGroup"
+              },
+              {
+                "Type": "RadioButton",
+                "Name": "distanceButton",
+                "X": 192,
+                "Y": 116,
+                "Width": 49,
+                "Height": 48,
+                "FileNameSelected": "icon_distance_active.png",
+                "FileNameSelectedPressed": "icon_distance_active.png",
+                "FileNameUnselected": "icon_distance_normal.png",
+                "FileNameUnselectedPressed": "icon_distance_normal.png",
+                "RadioButtonGroup": "radioButtonGroup1"
+              },
+              {
+                "Type": "Container",
+                "Name": "bpmText",
+                "Y": 21,
+                "Width": 241,
+                "Height": 81,
+                "Visible": false,
+                "Components": [
+                  {
+                    "Type": "TextArea",
+                    "Name": "bpmValue",
+                    "X": 15,
+                    "Y": 8,
+                    "Width": 114,
+                    "Height": 70,
+                    "TextId": "dashboardSmallBpm",
+                    "TextRotation": "0",
+                    "Color": {
+                      "Red": 181,
+                      "Green": 215,
+                      "Blue": 253
+                    },
+                    "Wildcard1": {}
+                  },
+                  {
+                    "Type": "TextArea",
+                    "Name": "bpmSuffix",
+                    "X": 139,
+                    "Y": 36,
+                    "Width": 294,
+                    "Height": 77,
+                    "TextId": "dashboardSmallBpmSuffix",
+                    "TextRotation": "0",
+                    "Color": {
+                      "Red": 181,
+                      "Green": 215,
+                      "Blue": 253
+                    }
+                  }
+                ]
+              },
+              {
+                "Type": "TextArea",
+                "Name": "timeText",
+                "X": 14,
+                "Y": 36,
+                "Width": 213,
+                "Height": 70,
+                "TextId": "dashboardSmallTime",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 181,
+                  "Green": 215,
+                  "Blue": 253
+                },
+                "Wildcard1": {
+                  "TextId": "hr",
+                  "UseBuffer": true,
+                  "BufferSize": 10
+                },
+                "Wildcard2": {
+                  "TextId": "min",
+                  "UseBuffer": true,
+                  "BufferSize": 10
+                }
+              },
+              {
+                "Type": "Container",
+                "Name": "distanceText",
+                "Y": 21,
+                "Width": 241,
+                "Height": 81,
+                "Visible": false,
+                "Components": [
+                  {
+                    "Type": "TextArea",
+                    "Name": "distanceValue",
+                    "X": 1,
+                    "Y": -13,
+                    "Width": 144,
+                    "Height": 70,
+                    "TextId": "dashboardSmallDist",
+                    "TextRotation": "0",
+                    "Color": {
+                      "Red": 181,
+                      "Green": 215,
+                      "Blue": 253
+                    },
+                    "Wildcard1": {
+                      "TextId": "distance"
+                    }
+                  },
+                  {
+                    "Type": "TextArea",
+                    "Name": "distanceSuffix",
+                    "X": 158,
+                    "Y": 15,
+                    "Width": 98,
+                    "Height": 48,
+                    "TextId": "dashboardSmallDistSuffix",
+                    "TextRotation": "0",
+                    "Color": {
+                      "Red": 181,
+                      "Green": 215,
+                      "Blue": 253
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "weatherButton",
+            "X": 30,
+            "Y": 20,
+            "Width": 122,
+            "Height": 112,
+            "Pressed": "button_pressed.png",
+            "Released": "button_normal.png",
+            "IconPressed": "icon_weather.png",
+            "IconReleased": "icon_weather.png",
+            "IconX": 29,
+            "IconY": 4,
+            "IconHeight": 72,
+            "IconWidth": 72
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "lockButton",
+            "X": 30,
+            "Y": 350,
+            "Width": 122,
+            "Height": 112,
+            "Pressed": "button_pressed.png",
+            "Released": "button_normal.png",
+            "IconPressed": "icon_lock.png",
+            "IconReleased": "icon_lock.png",
+            "IconX": 20,
+            "IconY": 20,
+            "IconHeight": 72,
+            "IconWidth": 72
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "languageButton",
+            "X": 660,
+            "Y": 341,
+            "Width": 122,
+            "Height": 112,
+            "Pressed": "button_pressed.png",
+            "Released": "button_normal.png",
+            "IconPressed": "icon_language.png",
+            "IconReleased": "icon_language.png",
+            "IconX": 20,
+            "IconY": 20,
+            "IconHeight": 72,
+            "IconWidth": 72
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "batteryButton",
+            "X": 648,
+            "Y": 20,
+            "Width": 122,
+            "Height": 112,
+            "Pressed": "button_pressed.png",
+            "Released": "button_normal.png",
+            "IconPressed": "battery_background.png",
+            "IconReleased": "battery_background.png",
+            "IconX": 29,
+            "IconY": 48,
+            "IconHeight": 38,
+            "IconWidth": 68
+          },
+          {
+            "Type": "Image",
+            "Name": "batteryIcon",
+            "X": 695,
+            "Y": 31,
+            "Width": 32,
+            "Height": 32,
+            "RelativeFilename": "battery_leaf.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "batteryLevel",
+            "X": 685,
+            "Y": 76,
+            "Width": 48,
+            "Height": 22,
+            "RelativeFilename": "battery_level_full_eco.png"
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "modeButton",
+            "X": -80,
+            "Y": 196,
+            "Width": 174,
+            "Height": 89,
+            "Pressed": "button_small_left_pressed.png",
+            "Released": "button_small_left_normal.png",
+            "IconPressed": "icon_mode.png",
+            "IconReleased": "icon_mode.png",
+            "IconX": 98,
+            "IconY": 18,
+            "IconHeight": 48,
+            "IconWidth": 49
+          },
+          {
+            "Type": "ButtonWithIcon",
+            "Name": "sizeButton",
+            "X": 706,
+            "Y": 196,
+            "Width": 174,
+            "Height": 89,
+            "Pressed": "button_small_right_pressed.png",
+            "Released": "button_small_right_normal.png",
+            "IconPressed": "icon_format.png",
+            "IconReleased": "icon_format.png",
+            "IconX": 28,
+            "IconY": 20,
+            "IconHeight": 48,
+            "IconWidth": 49
+          },
+          {
+            "Type": "Container",
+            "Name": "textContainer",
+            "Width": 250,
+            "Height": 250,
+            "Components": [
+              {
+                "Type": "TextArea",
+                "Name": "temperatureText",
+                "X": 41,
+                "Y": 136,
+                "Width": 55,
+                "Height": 46,
+                "TextId": "dashboardTemp",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 181,
+                  "Green": 215,
+                  "Blue": 253
+                },
+                "Wildcard1": {}
+              },
+              {
+                "Type": "TextArea",
+                "Name": "temperatureSuffix",
+                "X": 96,
+                "Y": 147,
+                "Width": 35,
+                "Height": 40,
+                "TextId": "dashboardTempSuffix",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 181,
+                  "Green": 215,
+                  "Blue": 253
+                }
+              },
+              {
+                "Type": "TextArea",
+                "Name": "batteryLevelText",
+                "X": 294,
+                "Y": 148,
+                "Width": 68,
+                "Height": 46,
+                "TextId": "dashboardBatLvl",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 181,
+                  "Green": 215,
+                  "Blue": 253
+                },
+                "Wildcard1": {
+                  "TextId": "dashboardBatLvlVal",
+                  "UseBuffer": true,
+                  "BufferSize": 10
+                }
+              },
+              {
+                "Type": "TextArea",
+                "Name": "lockText",
+                "X": 41,
+                "Y": 301,
+                "Width": 100,
+                "Height": 40,
+                "TextId": "dashboardLock",
+                "TextRotation": "0"
+              },
+              {
+                "Type": "TextArea",
+                "Name": "selectText",
+                "X": 634,
+                "Y": 301,
+                "Width": 150,
+                "Height": 40,
+                "TextId": "dashboardSelect",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 181,
+                  "Green": 215,
+                  "Blue": 253
+                }
+              }
+            ]
+          },
+          {
+            "Type": "TextArea",
+            "Name": "batteryLevelSuffix",
+            "X": 721,
+            "Y": 147,
+            "Width": 35,
+            "Height": 40,
+            "TextId": "dashboardBatLvlSuffix",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 181,
+              "Green": 215,
+              "Blue": 253
+            }
+          },
+          {
+            "Type": "Container",
+            "Name": "languageSelector",
+            "X": 800,
+            "Width": 404,
+            "Height": 480,
+            "Moveable": true,
+            "Components": []
+          },
+          {
+            "Type": "Box",
+            "Name": "divider",
+            "X": 247,
+            "Y": 239,
+            "Width": 306,
+            "Height": 2,
+            "Color": {
+              "Red": 14,
+              "Green": 32,
+              "Blue": 52
+            }
+          },
+          {
+            "Type": "SvgImage",
+            "Name": "gaugeBGLeft",
+            "X": 154,
+            "Y": 22,
+            "Width": 150,
+            "Height": 436,
+            "Image": "gauge_base.svg",
+            "ImageHorizontalScale": 1.0,
+            "ImageVerticalScale": 1.0
+          },
+          {
+            "Type": "SvgImage",
+            "Name": "gaugeBGRight",
+            "X": 496,
+            "Y": 22,
+            "Width": 150,
+            "Height": 436,
+            "Image": "gauge_base.svg",
+            "ImageHorizontalScale": 1.0,
+            "ImageVerticalScale": 1.0,
+            "RotationCenterX": 75.0,
+            "RotationCenterY": 218.0,
+            "RotationDegrees": 180.0
+          },
+          {
+            "Type": "TextArea",
+            "Name": "speedText",
+            "X": 255,
+            "Y": 233,
+            "Width": 125,
+            "Height": 172,
+            "TextId": "speedkm",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 198,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "km",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "powerText",
+            "X": 417,
+            "Y": 229,
+            "Width": 203,
+            "Height": 224,
+            "TextId": "PowerWh",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 255,
+              "Blue": 120
+            },
+            "Alpha": 231,
+            "Wildcard1": {
+              "TextId": "wh",
+              "UseBuffer": true,
+              "BufferSize": 10
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "powerLabel",
+            "X": 420,
+            "Y": 356,
+            "Width": 110,
+            "Height": 31,
+            "TextId": "Power",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 181,
+              "Green": 215,
+              "Blue": 253
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "speedLabel",
+            "X": 300,
+            "Y": 356,
+            "Width": 80,
+            "Height": 31,
+            "TextId": "speed",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 181,
+              "Green": 215,
+              "Blue": 253
+            }
+          },
+          {
+            "Type": "SvgImage",
+            "Name": "indicatorSpeed",
+            "X": 350,
+            "Y": 14,
+            "Width": 50,
+            "Height": 50,
+            "Image": "Indicator.svg",
+            "LockToCenter": true,
+            "ImagePositionX": 3.0,
+            "ImagePositionY": 14.0,
+            "ImageHorizontalScale": 1.0,
+            "ImageVerticalScale": 1.0,
+            "RotationCenterX": 25.0,
+            "RotationCenterY": 25.0,
+            "RotationDegrees": 90.0
+          },
+          {
+            "Type": "SvgImage",
+            "Name": "indicatorPower",
+            "X": 400,
+            "Y": 14,
+            "Width": 50,
+            "Height": 50,
+            "Image": "Indicator.svg",
+            "LockToCenter": true,
+            "ImagePositionX": 3.0,
+            "ImagePositionY": 14.0,
+            "ImageHorizontalScale": 1.0,
+            "ImageVerticalScale": 1.0,
+            "RotationCenterX": 25.0,
+            "RotationCenterY": 25.0,
+            "RotationDegrees": 90.0
+          },
+          {
+            "Type": "TextArea",
+            "Name": "speedLabel0",
+            "X": 351,
+            "Y": 397,
+            "Width": 139,
+            "Height": 36,
+            "TextId": "__SingleUse_0O7O",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 58,
+              "Green": 102,
+              "Blue": 150
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "speedLabel25",
+            "X": 205,
+            "Y": 228,
+            "Width": 19,
+            "Height": 36,
+            "TextId": "__SingleUse_5V5K",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 58,
+              "Green": 102,
+              "Blue": 150
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "speedLabel50",
+            "X": 348,
+            "Y": 58,
+            "Width": 38,
+            "Height": 36,
+            "TextId": "__SingleUse_F1F4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 58,
+              "Green": 102,
+              "Blue": 150
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "powerLabel0",
+            "X": 324,
+            "Y": 402,
+            "Width": 32,
+            "Height": 26,
+            "TextId": "__SingleUse_WWRV",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 58,
+              "Green": 102,
+              "Blue": 150
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "powerLabel15",
+            "X": 562,
+            "Y": 226,
+            "Width": 32,
+            "Height": 26,
+            "TextId": "__SingleUse_1Y66",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 58,
+              "Green": 102,
+              "Blue": 150
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "powerLabel30",
+            "X": 409,
+            "Y": 54,
+            "Width": 63,
+            "Height": 33,
+            "TextId": "__SingleUse_RKL4",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 58,
+              "Green": 102,
+              "Blue": 150
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "bpmButtonClicked",
+            "Trigger": {
+              "Type": "TriggerRadioButtonSelected",
+              "TriggerComponent": "bpmButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "bpmButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "timeButtonClicked",
+            "Trigger": {
+              "Type": "TriggerRadioButtonSelected",
+              "TriggerComponent": "timeButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "timeButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "distanceButtonClicked",
+            "Trigger": {
+              "Type": "TriggerRadioButtonSelected",
+              "TriggerComponent": "distanceButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "distanceButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "weatherButtonClicked",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "weatherButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "weatherButtonClicked"
+            }
+          },
+          {
+            "InteractionName": "batteryButtonClicked",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "batteryButton"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionNone",
+              "ActionComponent": "DashboardSmall"
+            }
+          },
+          {
+            "InteractionName": "modeButtonClicked",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "modeButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "led1_control"
+            }
+          },
+          {
+            "InteractionName": "sizeButtonClicked",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "sizeButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "led2_control"
+            }
+          },
+          {
+            "InteractionName": "lockButtonClicked",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "lockButton"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "lock_unlock_fn"
+            }
+          }
+        ],
+        "CustomActions": [
+          {
+            "Name": "action1"
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [],
+    "Name": "dasbord",
+    "Resolution": {
+      "Width": 800,
+      "Height": 480
+    },
+    "SelectedColorDepth": 24,
+    "StartupScreenName": "DashboardSmall",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      24
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bpp",
+      "24": "LCD24bpp"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 800,
+        "Height": 480
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD24bpp": {
+        "Id": "LCD24bpp",
+        "IsEnabled": true
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "CompileTargetCommandOverride": "make -f ../../gcc/Makefile -j8",
+    "FlashTargetCommandOverride": "make -f ../../gcc/Makefile flash",
+    "FlashTargetIntCommandOverride": "make -f ../../gcc/Makefile intflash",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Landscape",
+    "Family": "STM32H7",
+    "SubFamily": "STM32H747/757",
+    "Toolchain": "STM32CubeIDE",
+    "Platform": "m7",
+    "ProjectFile": "../../STM32H747I-DISCO.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": [
+      "CWRVector",
+      "VectorFonts",
+      "Video"
+    ]
+  },
+  "Version": "4.25.0",
+  "CreatedBy": "4.25.0"
+}

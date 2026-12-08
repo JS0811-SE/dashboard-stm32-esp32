@@ -1,0 +1,16 @@
+# STM32CubeIDE build output
+**/Debug/
+**/Release/
+
+# TouchGFX simulator build output
+**/TouchGFX/build/
+
+# Compiled files and generated build metadata
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.map
+*.list
